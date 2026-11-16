@@ -17,3 +17,21 @@ dist-tsc/
 .mole/local/
 # review 2 (T73): a crash-orphaned priorities.md.lock (proper-lockfile's own lock directory) must never land here
 .mole/*.lock
+
+# d10 repo layout (2026-11-15): local env, never committed, personal per-machine overrides/secrets
+.env
+.env.*
+*.local
+mise.local.toml
+
+# d10 repo layout: scratch/ is a visible, git-ignored root for throwaway experiments
+# (see docs/layout.md). Never auto-deleted, never committed.
+scratch/
+
+# d10 repo layout: runs/ is the agent-only generated-output root (benchmark/eval run
+# output, traces, caches). Ignored by default; a few reviewed summary files are
+# un-ignored below so results stay inspectable without committing raw run data.
+runs/**
+!runs/README.md
+!runs/**/*-summary.md
+!runs/**/*-summary.json
