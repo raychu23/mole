@@ -7,4 +7,6 @@ ledger (newest last, nothing deleted)
     2026-12-16 18:44      checks ran: python3 -m py_compile evals/inspect/dcbench_eval/*.py && test -f docs/experiments.md && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
     2026-12-16 18:44      submitted → verified      reviewer ledger-cleanup-audit · findings: none: fresh review (not owner hermes-build), 4 real review rounds on record in main's git log (bc3d993, fece904, 09bf0bc, a4bf0ba) culminating in 980e6a6 'reviews r1-r4, r4 PASS'
     2026-12-16 18:44      checks ran: python3 -m py_compile evals/inspect/dcbench_eval/*.py && test -f docs/experiments.md && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
+    2026-12-16 18:44      verified → integrated      merge 980e6a6 Merge T93 public eval kit (reviews r1-r4, r4 PASS deleg_060c1688), ancestor of main · combined checks exit 0
+    2026-12-16 18:44      combined checks ran: python3 -m py_compile evals/inspect/dcbench_eval/*.py && test -f docs/experiments.md && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
 ```
