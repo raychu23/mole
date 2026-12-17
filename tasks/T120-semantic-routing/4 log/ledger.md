@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-12-16 18:53      checks ran: npx vitest run packages/decisions && npx tsc -b packages/decisions in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (at new Promise (<anonymous>))
     2026-12-16 18:55      verified → integrated      merge 91761cb Merge T120 Q13 opt-in embedBoost plus governs summary routing, review PASS, plus ab7f3d3 Merge T120c Q13, embed-route wired through cascadeCheck opt-in review PASS plus fresh-repo eval no improvement shown,
     2026-12-16 18:55      combined checks ran: npx vitest run packages/decisions && npx tsc -b packages/decisions in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-16 18:55      integrated → done      outcome: Opt-in embedBoost plus governsSummary RRF routing shipped and merged (91761cb, review PASS, SEEN R at 5 .853 to .912). Q13 NEW-repo follow-up eval ran to completion and merged (ab7f3d3, review PASS): NO IMPROVEM
+    2026-12-16 18:55      prevents: none: bookkeeping close-out of already-merged, already-reviewed work, no blocked or failed transition in its ledger.md to prevent [source: tasks/T120-semantic-routing; added: 2026-12-16]
 ```
