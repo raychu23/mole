@@ -10,4 +10,6 @@ ledger (newest last, nothing deleted)
     2026-12-16 18:52      checks ran: npx vitest run packages/decisions && npx tsc -b packages/decisions in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (at new Promise (<anonymous>))
     2026-12-16 18:53      submitted → verified      reviewer ledger-cleanup-audit · findings: none: fresh review (owner was unclaimed), both merge commits found on main with review-PASS messages, 91761cb Merge T120 Q13 opt-in embedBoost review PASS, and ab7f3d3 Merge T120
     2026-12-16 18:53      checks ran: npx vitest run packages/decisions && npx tsc -b packages/decisions in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-16 18:55      verified → integrated      merge 91761cb Merge T120 Q13 opt-in embedBoost plus governs summary routing, review PASS, plus ab7f3d3 Merge T120c Q13, embed-route wired through cascadeCheck opt-in review PASS plus fresh-repo eval no improvement shown,
+    2026-12-16 18:55      combined checks ran: npx vitest run packages/decisions && npx tsc -b packages/decisions in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (at new Promise (<anonymous>))
 ```
