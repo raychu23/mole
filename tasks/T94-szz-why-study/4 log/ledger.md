@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-12-16 18:45      checks ran: (cd "tasks/T94-szz-why-study/4 log" && shasum -a 256 -c FROZEN.sha256) && test -f "tasks/T94-szz-why-study/4 log/results.md" && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
     2026-12-16 18:45      verified → integrated      merge c32478a Merge T94 szz-why-study, D82 pre-registered SZZ study NULL result (23 events below the 30-event power threshold, OR 0.91 CI 0.32 to 2.53), review PASS, plus follow-up 414698f review PASS fix, both ancestors
     2026-12-16 18:45      combined checks ran: (cd "tasks/T94-szz-why-study/4 log" && shasum -a 256 -c FROZEN.sha256) && test -f "tasks/T94-szz-why-study/4 log/results.md" && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
+    2026-12-16 18:45      integrated → done      outcome: D82 SZZ why-study complete: honest NULL result (23 bug-inducing events, below the 30-event power threshold, OR 0.91, CI 0.32 to 2.53) in tasks/T94-szz-why-study/4 log/results.md, merged to main via c32478a + 414
+    2026-12-16 18:45      prevents: none: bookkeeping close-out of already-merged, already-reviewed work, no blocked or failed transition in its ledger.md to prevent [source: tasks/T94-szz-why-study; added: 2026-12-16]
 ```
