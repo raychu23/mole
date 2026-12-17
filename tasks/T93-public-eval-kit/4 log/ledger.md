@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-12-16 18:44      checks ran: python3 -m py_compile evals/inspect/dcbench_eval/*.py && test -f docs/experiments.md && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
     2026-12-16 18:44      verified → integrated      merge 980e6a6 Merge T93 public eval kit (reviews r1-r4, r4 PASS deleg_060c1688), ancestor of main · combined checks exit 0
     2026-12-16 18:44      combined checks ran: python3 -m py_compile evals/inspect/dcbench_eval/*.py && test -f docs/experiments.md && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
+    2026-12-16 18:44      integrated → done      outcome: Public Inspect AI A/B kit (evals/inspect/dcbench_eval, task mole_ab) shipped for Mole's public users: claude_code/codex via inspect-swe, docs/experiments.md, private-string scan clean, merged to main via 980e6a6
+    2026-12-16 18:44      prevents: none: bookkeeping close-out of already-merged, already-reviewed work, no blocked/failed transition in its ledger.md to prevent [source: tasks/T93-public-eval-kit; added: 2026-12-16]
 ```
