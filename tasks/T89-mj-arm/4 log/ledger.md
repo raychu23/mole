@@ -5,4 +5,6 @@ ledger (newest last, nothing deleted)
     2026-11-04 15:12      ready → running      worktree /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T89-mj-arm · branch ledger/t89-mj-arm · base ?
     2026-12-16 18:44      running → submitted      report: T63 pre-registered M+J arm: protocol addendum frozen+hashed, dry run 3/3, 24 scored runs (8 dcbench tasks x 3) completed same day (2026-11-04). Results: context/product-plan/systems/metrics-proof/productivity/res
     2026-12-16 18:44      checks ran: test -f "context/product-plan/systems/metrics-proof/productivity/results-mj.md" && python3 -m py_compile "context/product-plan/systems/metrics-proof/productivity/scripts/run_dcbench_mj.py" && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
+    2026-12-16 18:44      submitted → verified      reviewer ledger-cleanup-audit · findings: none: fresh review (not owner hermes-build), results-mj.md on disk, 24 runs reported, honest negative/flat finding (judge never fired, no claimed win), run_dcbench_mj.py compiles
+    2026-12-16 18:44      checks ran: test -f "context/product-plan/systems/metrics-proof/productivity/results-mj.md" && python3 -m py_compile "context/product-plan/systems/metrics-proof/productivity/scripts/run_dcbench_mj.py" && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
 ```
