@@ -7,4 +7,6 @@ ledger (newest last, nothing deleted)
     2026-12-16 18:44      checks ran: (cd "tasks/T94-szz-why-study/4 log" && shasum -a 256 -c FROZEN.sha256) && test -f "tasks/T94-szz-why-study/4 log/results.md" && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
     2026-12-16 18:45      submitted → verified      reviewer ledger-cleanup-audit · findings: none: fresh review (not owner hermes-build), 2 real review rounds on record in main git log (c32478a review PASS, 414698f review PASS citing Cameron and Miller 2015), FROZEN.sha2
     2026-12-16 18:45      checks ran: (cd "tasks/T94-szz-why-study/4 log" && shasum -a 256 -c FROZEN.sha256) && test -f "tasks/T94-szz-why-study/4 log/results.md" && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
+    2026-12-16 18:45      verified → integrated      merge c32478a Merge T94 szz-why-study, D82 pre-registered SZZ study NULL result (23 events below the 30-event power threshold, OR 0.91 CI 0.32 to 2.53), review PASS, plus follow-up 414698f review PASS fix, both ancestors
+    2026-12-16 18:45      combined checks ran: (cd "tasks/T94-szz-why-study/4 log" && shasum -a 256 -c FROZEN.sha256) && test -f "tasks/T94-szz-why-study/4 log/results.md" && echo OK in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (OK)
 ```

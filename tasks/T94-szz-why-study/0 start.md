@@ -1,5 +1,5 @@
 ---
-state: verified
+state: integrated
 owner: hermes-build
 repo: /Users/a1/Desktop/CS Code/3 Project/Mole
 branch: ledger/t94-szz-why-study
@@ -7,16 +7,16 @@ worktree: /Users/a1/Desktop/CS Code/3 Project/Mole
 base:
 reviewer: ledger-cleanup-audit
 updated: 2026-12-16 18:45
-status: ledger verified
-next: merge → ledger move <task> integrated --merge … (ledger reruns checks in the repo)
+status: ledger integrated
+next: record outcome → ledger move <task> done --outcome … --resources … --prevents …
 claimed: 2026-11-04 16:47
 ---
 ```notes
 T94-szz-why-study      ledger task (rules.md §3 code features)      project tasks
     goal                    D82: does a stated 'why' (decision record / ADR / rationale in the commit or PR) go with fewer bug-inducing changes? SZZ via PyDriller on public repos with ADRs, pre-registered, honest either way
     done-when               prior-art (SZZ variants, PyDriller, published ADR-quality studies) · protocol frozen before mining · >=3 repos · effect + CI + confounders (size, churn, author experience) · results doc, losses first
-    status                  2026-12-16 verified      reviewer ledger-cleanup-audit · findings: none: fresh review (not owner hermes-build), 2 real review rounds on record in
-    next                    merge → ledger move <task> integrated --merge … (ledger reruns checks in the repo)
+    status                  2026-12-16 integrated      merge c32478a Merge T94 szz-why-study, D82 pre-registered SZZ study NULL result (23 events below the 30-event power thre
+    next                    record outcome → ledger move <task> done --outcome … --resources … --prevents …
     pinned
     mode                    one worker
     boundary                bench/ or evals/ scripts + a results doc in the task folder
