@@ -1,22 +1,22 @@
 ---
-state: running
+state: submitted
 owner: subagent-docs-layout-fix
 repo: /Users/a1/Desktop/CS Code/3 Project/Mole
 branch: ledger/t121-fix-export-public-layout-agents-md
 worktree: /Users/a1/Desktop/CS Code/3 Project/Mole-worktrees/T121-fix-export-public-layout-agents-md
 base: f29a56b
 reviewer:
-updated: 2026-12-18 17:06
-status: ledger running
-next: worker finishes → ledger move <task> submitted --report … (ledger runs the checks row)
+updated: 2026-12-18 17:25
+status: ledger submitted
+next: fresh reviewer → ledger move <task> verified --reviewer … --findings …
 claimed: 2026-12-18 17:06
 ---
 ```notes
 T121-fix-export-public-layout-agents-md      ledger task (rules.md §3 code features)      project tasks
     goal                    Fix npm run check failure: scripts/export-public.test.ts PRIVATE-STRING SCAN FAILED on docs/layout.md (forbidden /AGENTS\.md/). Root cause: docs/layout.md's 'core' bullet names this repo's own private AGENTS.md literally; AGENTS.md is deliberately excluded from the public export (not in export-public.mjs's include list) and, per the T93 round-2 fix, is no longer auto-redacted -- only allowlisted for genuinely generic cross-agent-convention uses. This reference is neither: it describes the private repo's own tracked instructions file, which the public export doesn't even ship, so the scan correctly flags it.
     done-when               npm run check passes (tsc + vitest, 0 failures) with docs/layout.md's prose fixed (literal AGENTS.md reference removed/reworded), not by weakening scripts/export-public.mjs's forbidden-string list or adding a new allowlist exception for this file
-    status                  2026-12-18 running      worktree /Users/a1/Desktop/CS Code/3 Project/Mole-worktrees/T121-fix-export-public-layout-agents-md · branch ledger/t121
-    next                    worker finishes → ledger move <task> submitted --report … (ledger runs the checks row)
+    status                  2026-12-18 submitted      report: docs/layout.md: replaced literal '`AGENTS.md`' in the 'core' bullet with 'the project instructions file' (commit
+    next                    fresh reviewer → ledger move <task> verified --reviewer … --findings …
     pinned
     mode                    one worker
     boundary                docs/layout.md only
