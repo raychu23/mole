@@ -9,8 +9,8 @@ un-ignored" shape).
 ## the four parts
 
 - **core** — everything git-tracked: `packages/`, `apps/`, `tasks/`, `evals/`,
-  `docs/`, config, `AGENTS.md`. If it ships or is read by a teammate/agent to
-  understand the project, it's core.
+  `docs/`, config, the project instructions file. If it ships or is read by a
+  teammate/agent to understand the project, it's core.
 - **local env** — machine/person-specific, never committed: `.env`, `.env.*`,
   `mise.local.toml`, anything named `*.local`. Secrets and per-machine overrides
   only. (Mole doesn't use these yet as of 2026-11-15 — added pre-emptively so the
