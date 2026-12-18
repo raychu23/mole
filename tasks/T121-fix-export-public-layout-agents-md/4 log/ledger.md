@@ -7,4 +7,6 @@ ledger (newest last, nothing deleted)
     2026-12-18 17:25      checks ran: npm run check in /Users/a1/Desktop/CS Code/3 Project/Mole-worktrees/T121-fix-export-public-layout-agents-md → exit 0 (mole steer: inbox for session s4 was not valid JSON (Unterminated string in JSON at position 31 (lin)
     2026-12-18 17:32      submitted → verified      reviewer subagent-fresh-review · findings: none. Diff is a single-line prose edit to docs/layout.md ('AGENTS.md' -> 'the project instructions file'), scoped exactly to the task boundary, no change to scripts/export-publi
     2026-12-18 17:32      checks ran: npm run check in /Users/a1/Desktop/CS Code/3 Project/Mole-worktrees/T121-fix-export-public-layout-agents-md → exit 0 (mole steer: inbox for session s4 was not valid JSON (Unterminated string in JSON at position 31 (lin)
+    2026-12-18 17:43      verified → integrated      merge b7e2d8c (cherry-picked from ledger/t121-fix-export-public-layout-agents-md@3d37019 via git checkout + commit --only, main was not fast-forwardable due to unrelated local changes) · combined checks exit 0 · note: np
+    2026-12-18 17:43      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/3 Project/Mole → exit 0 (mole steer: inbox for session s4 was not valid JSON (Unterminated string in JSON at position 31 (lin)
 ```
