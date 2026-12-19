@@ -18,4 +18,6 @@ ledger (newest last, nothing deleted)
     2026-11-01 22:17      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T47-temporal-tenant-recorded-time → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-11-01 22:20      verified → integrated      merge f26ea6b · combined checks exit 0 · note: npm run check on main exit 0
     2026-11-01 22:20      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: T47 4th submission: fixed same-value overlap crash (standard temporal coalescing, Snodgrass ch.6/SQL:2011/XTDB put) -- same-value overlapping/adjacent live rows now routed through the FOR-PORTION-OF path and mer
+    2026-12-18 18:18      prevents: packages/temporal/test/contradiction.test.ts T47 overlap/coalescing regression tests [source: tasks/T47-temporal-tenant-recorded-time; added: 2026-12-18]
 ```
