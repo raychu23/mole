@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-02 18:24      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T54-engine-in-check → exit 0 (at new Promise (<anonymous>))
     2026-11-02 18:25      verified → integrated      merge 3a0f2d1 (main check 960 pass, /Users/a1/.hermes/cache/scratch/mole-build/main-check-t54.txt) · combined checks exit 0
     2026-11-02 18:25      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T54-engine-in-check/2 insights.md · checks exit 0 · note: worktree fast-forwarded to main 3a0f2d1, gitignored generated data/m0-engine-report.json copied from main (merged a6f6aeb7e, ancestor of main confi
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T54-engine-in-check; added: 2026-12-18]
 ```
