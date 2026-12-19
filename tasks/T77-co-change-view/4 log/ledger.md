@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-03 06:50      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T77-co-change-view → exit 0 (at new Promise (<anonymous>))
     2026-11-03 06:52      verified → integrated      merge c12580f (main check green: Tests  1268 passed | 19 skipped (1287), mole-build/main-check-waveC.txt) · combined checks exit 0
     2026-11-03 06:52      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T77-co-change-view/2 insights.md, proof 4 log/backstage-top20.{txt,json} · checks exit 0 (merged c12580ff0, ancestor of main confirmed) · resources: retain · prevents: none: already-evidenced clean integra
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T77-co-change-view; added: 2026-12-18]
 ```
