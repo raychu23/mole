@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-11-01 21:50      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T43-full-rationale-records → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-11-01 21:57      verified → integrated      merge 3d9fe50 · combined checks exit 0 · note: npm run check on main 3d9fe50 exit 0
     2026-11-01 21:57      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: All 4 reviewer findings fixed, red test first then fix, each its own commit on ledger/t43-full-rationale-records (worktree Project/Mole-worktrees/T43-full-rationale-records): P0 rationale.ts sectionsOf keeps unm
+    2026-12-18 18:18      prevents: packages/decisions/test/rationale.test.ts T43 review-fix regression tests [source: tasks/T43-full-rationale-records; added: 2026-12-18]
 ```
