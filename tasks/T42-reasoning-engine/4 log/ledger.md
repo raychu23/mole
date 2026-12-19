@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-01 17:20      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T42-reasoning-engine → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-11-01 17:23      verified → integrated      merge 855d112 · combined checks exit 0 · note: npm run check on main 855d112+341c15d → 80 files passed, 557 tests, exit 0
     2026-11-01 17:23      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: packages/reasoning 17/17 tests, oracle 6/6 carneades-4, property 520 seqs, p95 25/12 ms at 10k args, npm run check 557 passed · checks exit 0 (merged 855d11267, ancestor of main confirmed) · resources: retain · 
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T42-reasoning-engine; added: 2026-12-18]
 ```
