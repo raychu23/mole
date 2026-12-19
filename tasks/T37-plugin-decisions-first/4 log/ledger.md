@@ -14,4 +14,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 21:54      checks ran: npm run check && node plugins/claude-code/test/m31.mjs in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T37-plugin-decisions-first → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 22:05      verified → integrated      merge 9a2173f · combined checks exit 0 · note: npm run check on main (468/482, 62/69 files) + node plugins/claude-code/test/m31.mjs → M31a 10/10 p95 534ms, M31b 10/10 → exit 0
     2026-10-29 22:05      combined checks ran: npm run check && node plugins/claude-code/test/m31.mjs in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: Unblocked after root-cause fix (shared vitest timeout, main@3af8a4a) + removed stale gitignored .mole/local/verify-fixtures leftovers from a prior run separately contaminating root test discovery. Merged main cl
+    2026-12-18 18:18      prevents: plugins/claude-code/test/m31.mjs T37 M31 plugin-latency regression check [source: tasks/T37-plugin-decisions-first; added: 2026-12-18]
 ```
