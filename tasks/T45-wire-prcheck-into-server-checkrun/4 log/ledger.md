@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-11-01 23:25      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T45-wire-prcheck-into-server-checkrun → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-11-01 23:29      verified → integrated      merge e1a5f5b · combined checks exit 0 · note: npm run check on main e1a5f5b exit 0
     2026-11-01 23:29      combined checks ran: npm run check in Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: Fixed both review round 2 findings, tests-first. P1: threaded GitHub push payload 'before' through webhook.ts -> compute-check-run job data -> computeCheckRun, used as prCheck's base when present/not all-zero/an
+    2026-12-18 18:18      prevents: packages/server/test/checkrun.spec.ts T45 review-2 base-ref regression tests [source: tasks/T45-wire-prcheck-into-server-checkrun; added: 2026-12-18]
 ```
