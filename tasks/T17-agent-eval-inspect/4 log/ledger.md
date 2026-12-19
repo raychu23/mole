@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 06:49      checks ran: python3 -m pytest evals/inspect/tests -q && npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T17-agent-eval-inspect → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 06:57      verified → integrated      merge bfd34fa · combined checks exit 0 · note: python3 -m pytest evals/inspect/tests -q && npm run check on main bfd34fa → exit 0 (3rd try, tries 1-2 failed only on timing tests in other packages under load 46-92: apps/v
     2026-10-29 06:57      combined checks ran: python3 -m pytest evals/inspect/tests -q && npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: branch ledger/t17-agent-eval-inspect @1b0a35d (red 4dfd168): evals/inspect = Inspect AI task with Inspect SWE claude_code() in Docker (mole-t17-eval 1.16 GB), arms none / mole (T15 hooks + MCP), B3-tidy + B3-rev
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T17-agent-eval-inspect; added: 2026-12-18]
 ```
