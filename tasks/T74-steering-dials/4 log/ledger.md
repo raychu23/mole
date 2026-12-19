@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-03 05:17      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T74-steering-dials → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-11-03 05:20      verified → integrated      merge 1aadb07 + T75 b7da8b2 (main check green: Tests 1219 passed / 19 skipped / 0 failed, mole-build/main-check-t75.txt) · combined checks exit 0
     2026-11-03 05:20      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T74-steering-dials/2 insights.md, proof 4 log/bench/review1-high2-latency.txt, worktree fast-forwarded to main (includes T75 fix for decision 0014) · checks exit 0 (merged 1aadb0781, ancestor of main confi
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T74-steering-dials; added: 2026-12-18]
 ```
