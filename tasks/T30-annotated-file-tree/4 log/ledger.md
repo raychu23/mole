@@ -15,4 +15,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 18:11      checks ran: npm run check && node packages/decisions/dist/bench/m22.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T30-annotated-file-tree → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 18:16      verified → integrated      merge 5457a5e47a7fa1c7f2834c50c8326ab017fcb1ee · combined checks exit 0 · note: npm run check on main after merge -> see below
     2026-10-29 18:16      combined checks ran: npm run check && node packages/decisions/dist/bench/m22.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: Decorations + intent cards integrated as-is at their real numbers (D39 'make it work'): M22 decorations p95 0.001-0.004ms per folder (target <=50ms) MET, empty/no-record folder shows nothing (done-when 4) MET, r
+    2026-12-18 18:18      prevents: apps/vscode/test/tree.test.ts T30 annotated-tree regression tests [source: tasks/T30-annotated-file-tree; added: 2026-12-18]
 ```
