@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 01:11      checks ran: npm run check && node packages/agentstate/dist/bench/m6.js && node packages/agentstate/dist/bench/m7.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T18-agent-states → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 01:14      verified → integrated      merge 3a3fce7 (merge of ledger/t18-agent-states) · combined checks exit 0 · note: on main 3a3fce7: npm run check 145/145 + m6 M6 100.0% (542/542) + m7 recall 100.0% (3116/3116) wrong 0.8%, exit 0, m1 m2 m3 m4 benches all
     2026-10-29 01:14      combined checks ran: npm run check && node packages/agentstate/dist/bench/m6.js && node packages/agentstate/dist/bench/m7.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: review-1 fixes 39baf15: F1 unreadable transcript skipped in root mode, F2 mole agents uses attribution's commit evidence (quiet commits), F3 unreadable folder skipped, F4 context = run's own checkout HEAD histor
+    2026-12-18 18:18      prevents: packages/agentstate/test/attribute-quiet.test.ts T18 review-fix regression tests [source: tasks/T18-agent-states; added: 2026-12-18]
 ```
