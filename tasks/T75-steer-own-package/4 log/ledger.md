@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-03 05:26      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T75-steer-own-package → exit 0 (at new Promise (<anonymous>))
     2026-11-03 05:33      verified → integrated      merge b7da8b2 + stress-test fix (accepted-items contract under load), main check green 1219/0 earlier, rerun by this move · combined checks exit 0
     2026-11-03 05:33      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T75-steer-own-package/2 insights.md, proof 4 log/red.txt · checks exit 0 (merged b7da8b21b, ancestor of main confirmed) · resources: retain · prevents: none: already-evidenced clean integration (no blocked
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T75-steer-own-package; added: 2026-12-18]
 ```
