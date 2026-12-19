@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-03 05:06      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T73-audience-order-input → exit 0 (at new Promise (<anonymous>))
     2026-11-03 05:09      verified → integrated      merge ebb6f5f, main check after T75 merge b7da8b2 (MAINCHECK) · combined checks exit 0
     2026-11-03 05:09      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T73-audience-order-input/2 insights.md, proof 4 log/reasoning-whatif-panel.png · checks exit 0 (merged ebb6f5f02, ancestor of main confirmed) · resources: retain · prevents: none: already-evidenced clean i
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T73-audience-order-input; added: 2026-12-18]
 ```
