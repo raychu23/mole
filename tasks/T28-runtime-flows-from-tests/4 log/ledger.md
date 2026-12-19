@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 07:34      checks ran: npm run check && node packages/flows/dist/bench/m20.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T28-runtime-flows-from-tests → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 08:09      verified → integrated      merge 1a21fbf · combined checks exit 0 · note: npm run check on main → 40 files, 281/281 passed, exit 0, node packages/flows/dist/bench/m20.js on main → exit 0, recovered 22/22 dynamic edges, invented 0, overhead <= 2x (
     2026-10-29 08:09      combined checks ran: npm run check && node packages/flows/dist/bench/m20.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: new packages/flows: Vite transform wraps every function body with enter/exit hooks (indexer-compatible ids, no added lines), runtime tracks the caller across await/yield (no AsyncLocalStorage), registries/new C(
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T28-runtime-flows-from-tests; added: 2026-12-18]
 ```
