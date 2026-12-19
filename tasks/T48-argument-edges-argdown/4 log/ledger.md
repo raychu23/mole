@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-11-01 21:28      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T48-argument-edges-argdown → exit 0 (at new Promise (<anonymous>))
     2026-11-01 21:33      verified → integrated      merge 616e00f · combined checks exit 0 · note: npm run check on main 616e00f → exit 0 (see scratch/t48-main-check.log)
     2026-11-01 21:33      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: P1 fixed: parser.ts now returns problems (line+message) for (a) blank line breaking an indented relation block -- confirmed against the live @argdown/core devDependency that this is genuinely invalid syntax, rel
+    2026-12-18 18:18      prevents: packages/decisions/test/argdown-parser.test.ts T48 silent-invalid-Argdown regression tests [source: tasks/T48-argument-edges-argdown; added: 2026-12-18]
 ```
