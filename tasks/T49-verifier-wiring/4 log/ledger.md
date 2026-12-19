@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-01 23:26      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T49-verifier-wiring → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-11-01 23:30      verified → integrated      merge e1a5f5b · combined checks exit 0 · note: npm run check on main e1a5f5b exit 0
     2026-11-01 23:30      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: Wired rules/check.ts into prCheck (crisp rule: hit kind, zero cost when no rules: item exists, throwaway git-worktree at head + merge-base records). Batched cascade escalation: N escalating decisions on one chec
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T49-verifier-wiring; added: 2026-12-18]
 ```
