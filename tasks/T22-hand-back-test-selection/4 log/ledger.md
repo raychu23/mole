@@ -15,4 +15,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 09:45      checks ran: npm run check && node packages/verify/dist/bench/m14.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T22-hand-back-test-selection → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 09:51      verified → integrated      merge 2cdf9ec · combined checks exit 0 · note: npm run check on main → 294/294 passed, exit 0, node packages/verify/dist/bench/m14.js on main → M14 caught 10/10 at 18.5% mean share of reaching tests (aggregate 1.3%), run
     2026-10-29 09:51      combined checks ran: npm run check && node packages/verify/dist/bench/m14.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: review-2 fixes: red c7b74b5 (P1-A, P2-A/B/D) → 92270ee + f067661: source-skipped selected tests (skip/todo/describe.skip/skipIf/runIf/ctx.skip) reported 'skipped by the test file', not an error, non-literal titl
+    2026-12-18 18:18      prevents: packages/verify/test/review-2.test.ts T22 review-2 skip/helper-rename regression tests [source: tasks/T22-hand-back-test-selection; added: 2026-12-18]
 ```
