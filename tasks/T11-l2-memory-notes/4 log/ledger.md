@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-10-28 21:47      checks ran: npm run check && node packages/memory/dist/bench/m1.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T11-l2-memory-notes → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-28 21:52      verified → integrated      merge e-merge on main (T11 merge commit c45a8c8) · combined checks exit 0 · note: npm run check on main 7b47c51 → 87/87 passed (2 of 3 consecutive runs, 1 run had 1 failed test under load avg ~23, T11 CLI 5s-timeout clas
     2026-10-28 21:52      combined checks ran: npm run check && node packages/memory/dist/bench/m1.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: round 2: review-1 P1-1 fixed (no name-only re-anchoring: deleted symbol → orphaned) + P2-1 (overload signatures in hash, moved+changed no longer exists, closes P2-2), regression tests packages/memory/test/review
+    2026-12-18 18:18      prevents: packages/memory/test/memory.test.ts T11 review-fix regression tests [source: tasks/T11-l2-memory-notes; added: 2026-12-18]
 ```
