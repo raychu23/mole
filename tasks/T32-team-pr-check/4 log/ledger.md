@@ -15,4 +15,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 18:26      checks ran: npm run check && node packages/decisions/dist/bench/m24.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T32-team-pr-check → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 18:33      verified → integrated      merge cc3f521 · combined checks exit 0 · note: npm run check on main (merge cc3f521) = exit 0, 58 files / 455 tests green. node packages/decisions/dist/bench/m24.js on main = M24 PASS: precision 0.93, recall 0.93, owners
     2026-10-29 18:33      combined checks ran: npm run check && node packages/decisions/dist/bench/m24.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: Options round 3 (options 4/5/6): export-declaration AST detector, comment/test-path noise filter, Terraform bare-block title gate (file-scoped). Frozen key/overlay untouched. M24 bar now PASSES. · checks exit 0 
+    2026-12-18 18:18      prevents: packages/decisions/test/pr-check-review-fixes.test.ts T32 review-fix regression tests [source: tasks/T32-team-pr-check; added: 2026-12-18]
 ```
