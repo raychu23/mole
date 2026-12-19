@@ -15,4 +15,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 22:20      checks ran: npm run check && node packages/decisions/dist/bench/m29.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T36-spec-kit-and-adr-import → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 22:26      verified → integrated      merge fe367515dc77d2371f72dbb96dd40efdd00d417f · combined checks exit 0 · note: npm run check on main (496/510, 65/72 files) + node packages/decisions/dist/bench/m29.js → M29a recall 100%, fields 100%, M29b anchored-flag
     2026-10-29 22:26      combined checks ran: npm run check && node packages/decisions/dist/bench/m29.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: Unblocked after root-cause fix (shared vitest timeout, main@3af8a4a) + stale .mole/local/verify-fixtures cleanup. Merged main cleanly (83f758b), no conflicts, npm install needed (T33's server deps - pg/fastify/e
+    2026-12-18 18:18      prevents: packages/decisions/test/import-t36.test.ts T36 importer regression tests [source: tasks/T36-spec-kit-and-adr-import; added: 2026-12-18]
 ```
