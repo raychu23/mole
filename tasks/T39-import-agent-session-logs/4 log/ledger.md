@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 23:16      checks ran: npm run check && node packages/agentstate/dist/bench/m33.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T39-import-agent-session-logs → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 23:28      verified → integrated      merge 823a11f · combined checks exit 0 · note: npm run check on main (823a11f) -> green, node packages/agentstate/dist/bench/m33.js -> MET (recall 100% 30/30 wrong 0, stale recall 100% 6/6, false-on-whitespace 0/3, model
     2026-10-29 23:28      combined checks ran: npm run check && node packages/agentstate/dist/bench/m33.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: Fixed P0 from fresh review: agent intent now wired into apps/vscode/src/hover.ts's actual hover (Touched/TouchedDeps + Surface.agentIntent), not only the one-panel agents section. M33 unaffected (recall 100% 30/
+    2026-12-18 18:18      prevents: apps/vscode/test/hover.test.ts T39 review-fix (hover vs panel-only) regression tests [source: tasks/T39-import-agent-session-logs; added: 2026-12-18]
 ```
