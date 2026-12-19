@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-02 19:25      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T59-lesson-revises-tenet → exit 0 (at new Promise (<anonymous>))
     2026-11-02 19:26      verified → integrated      merge b8f075f (main check 989 pass, /Users/a1/.hermes/cache/scratch/mole-build/main-check-t59.txt) · combined checks exit 0
     2026-11-02 19:26      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T59-lesson-revises-tenet/2 insights.md, proof 4 log/replay.txt · checks exit 0 · note: worktree fast-forwarded to main b8f075f, gitignored generated data/m0-engine-report.json copied from main (merged 4915
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T59-lesson-revises-tenet; added: 2026-12-18]
 ```
