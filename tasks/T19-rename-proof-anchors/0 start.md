@@ -1,22 +1,22 @@
 ---
-state: integrated
+state: done
 owner: mole-builder-2 (Hermes chat)
 repo: /Users/a1/Desktop/CS Code/Project/Mole
 branch: ledger/t19-rename-proof-anchors
 worktree: /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T19-rename-proof-anchors
 base: 0032278
 reviewer: self-fresh-review
-updated: 2026-10-29 10:29
-status: ledger integrated
-next: record outcome → ledger move <task> done --outcome … --resources … --prevents …
+updated: 2026-12-18 18:18
+status: ledger done
+next: —
 claimed: 2026-10-29 10:07
 ---
 ```notes
 T19-rename-proof-anchors      ledger task (rules.md §3 code features)      project tasks
     goal                    Make note and memory anchors survive renames: when a function, method or class is renamed (or renamed + moved), re-attach its notes, seen history and past-fix links by matching the normalized body hash and call-graph neighbors, instead of marking them deleted/orphaned (T13 found 'renamed symbol shows deleted')
     done-when               1) mole memory and mole since report 'renamed: old → new' and keep the note fresh when only the name changed; 2) M9 bench: every rename found in the Mole repo and the Excalidraw clone history (git log -M + TS symbol diff), key written before the code → >= 95% re-anchored to the right symbol, 0 wrong re-anchors; 3) ambiguous case (two candidates with the same body) → stays orphaned and lists both candidates, never guesses; 4) failure case: a rename plus a body edit above a similarity threshold is reported as 'renamed + changed' (stale), not silently fresh; 5) npm run check passes
-    status                  2026-10-29 integrated      merge 1716ca6 · combined checks exit 0 · note: npm run check on main -> pass (372/372, 49 test files), m9 bench -> froze
-    next                    record outcome → ledger move <task> done --outcome … --resources … --prevents …
+    status                  2026-12-18 done      outcome: Merged main into ledger/t19-rename-proof-anchors (clean auto-merge, no conflicts). Kept body-only matcher per D
+    next                    —
     pinned
     mode                    code
     boundary                packages/memory/** (anchor + re-anchor only), tasks/T19-rename-proof-anchors/**
@@ -28,6 +28,7 @@ T19-rename-proof-anchors      ledger task (rules.md §3 code features)      proj
                             result: frozen key 88.9% right (32/36), 0 wrong · caller-evidence path failed the held-out gate (hermes ui-tui 81.8%, 3 wrong), reverted (ruling 1 §7)
                             side effect: history reads fetched missing objects into ~/.hermes/hermes-agent/.git (no working-tree, branch or history change)
                             NEEDS YOU: integrate as is + reword the resume phrase to the measured number (Resume + interview §6), or new task for a stronger matcher
+    prevents                packages/memory/test/rename.test.ts T19 rename-matcher regression tests
     came from               USER 2026-10-29 01:00 'no the resume is the plan. thats why im building it dummy … be daring ambitious pls' · Resume + interview.md target bullets · loop-goals E6
     links                   4 log/ledger.md (every transition + its evidence)
     harness                 hermes

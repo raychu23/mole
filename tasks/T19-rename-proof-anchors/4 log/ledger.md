@@ -15,4 +15,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 10:24      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T19-rename-proof-anchors → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 10:29      verified → integrated      merge 1716ca6 · combined checks exit 0 · note: npm run check on main -> pass (372/372, 49 test files), m9 bench -> frozen 88.9% (32/36) wrong 0, held-out1 68.2% wrong 3, held-out2 85.7% wrong 1, target >=95% wrong 0 NOT 
     2026-10-29 10:29      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: Merged main into ledger/t19-rename-proof-anchors (clean auto-merge, no conflicts). Kept body-only matcher per D33/ruling-1 fallback (Raymond 10-29 10:04), no new matcher options added. m9-key.json, m9.ts, m9-hel
+    2026-12-18 18:18      prevents: packages/memory/test/rename.test.ts T19 rename-matcher regression tests [source: tasks/T19-rename-proof-anchors; added: 2026-12-18]
 ```
