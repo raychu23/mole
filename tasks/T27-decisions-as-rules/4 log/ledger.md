@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 07:54      checks ran: npm run check && node packages/decisions/dist/bench/m19.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T27-decisions-as-rules → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 07:55      verified → integrated      merge 2c05450 · combined checks exit 0 · note: npm run check && node packages/decisions/dist/bench/m19.js on main 2c05450 -> pass (ledger-run), merged branch 0e5de79: 271/271 tests, M19 caught 10/10 citing decision, 0 fa
     2026-10-29 07:55      combined checks ran: npm run check && node packages/decisions/dist/bench/m19.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: decision records carry rules: forbid import -> real dependency-cruiser forbidden rules, forbid call -> TS call scan, mole rules [--json] [--emit] cites decision id/title/flag/why + record file:line, syntax error
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T27-decisions-as-rules; added: 2026-12-18]
 ```
