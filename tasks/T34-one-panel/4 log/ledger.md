@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 17:30      checks ran: npm run check && node apps/vscode/scripts/m26.mjs in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T34-one-panel → exit 0 (⚡ Done in 353ms)
     2026-10-29 18:19      verified → integrated      merge 6913c7fd9de4b009e90c60996781ef0871cfe5a5 · combined checks exit 0 · note: npm run check on main after merging T30+T34 -> 53/53 files, 396/396 tests, clean
     2026-10-29 18:19      combined checks ran: npm run check && node apps/vscode/scripts/m26.mjs in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (⚡ Done in 291ms)
+    2026-12-18 18:18      integrated → done      outcome: Built the Mole sidebar WebviewViewProvider (apps/vscode/src/panelData.ts, panelRunners.ts, panelView.ts, webview/panel.ts) wired into extension.ts + package.json (activity-bar view mole.panelView, 14 command-pal
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T34-one-panel; added: 2026-12-18]
 ```
