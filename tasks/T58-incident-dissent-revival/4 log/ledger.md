@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-02 19:03      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T58-incident-dissent-revival → exit 0 (at new Promise (<anonymous>))
     2026-11-02 19:04      verified → integrated      merge 4c3cabf (main check 979 pass, /Users/a1/.hermes/cache/scratch/mole-build/main-check-t58.txt) · combined checks exit 0
     2026-11-02 19:04      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T58-incident-dissent-revival/2 insights.md, proof 4 log/replay.txt · checks exit 0 · note: worktree fast-forwarded to main 4c3cabf, gitignored generated data/m0-engine-report.json copied from main (merged 
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T58-incident-dissent-revival; added: 2026-12-18]
 ```
