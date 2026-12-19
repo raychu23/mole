@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-03 03:48      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T66-export-convention-trap → exit 0 (at new Promise (<anonymous>))
     2026-11-03 03:51      verified → integrated      merge 03d30e5, main 91aec47 full check 1133 pass 0 fail (/Users/a1/.hermes/cache/scratch/mole-build/main-check-waveA.txt) · combined checks exit 0
     2026-11-03 03:51      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T66-export-convention-trap/2 insights.md · checks exit 0 (merged 03d30e510, ancestor of main confirmed) · resources: retain · prevents: none: already-evidenced clean integration (no blocked/failed/changes-
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T66-export-convention-trap; added: 2026-12-18]
 ```
