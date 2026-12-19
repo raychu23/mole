@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-03 04:31      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T71-case-recall → exit 0 (at new Promise (<anonymous>))
     2026-11-03 04:33      verified → integrated      merge 65b48f7, main 2101b06 full check 1160 pass 0 fail (/Users/a1/.hermes/cache/scratch/mole-build/main-check-t71t72.txt) · combined checks exit 0
     2026-11-03 04:33      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (at new Promise (<anonymous>))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T71-case-recall/2 insights.md, proof 4 log/results.md · checks exit 0 (merged 65b48f7cf, ancestor of main confirmed) · resources: retain · prevents: none: already-evidenced clean integration (no blocked/fa
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T71-case-recall; added: 2026-12-18]
 ```
