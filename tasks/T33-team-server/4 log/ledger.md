@@ -17,4 +17,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 19:20      checks ran: npm run check && node packages/server/dist/bench/m25.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T33-team-server → exit 0 (})
     2026-10-29 19:26      verified → integrated      merge 7020b5e (merge T33-team-server into main) + c975baf (root vitest exclude fix for context/reference) · combined checks exit 0 · note: npm run check on main -> 69/69 test files, 482/482 tests pass, node packages/serv
     2026-10-29 19:26      combined checks ran: npm run check && node packages/server/dist/bench/m25.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (})
+    2026-12-18 18:18      integrated → done      outcome: Root-cause fix for the review round 2 BLOCKING finding (data-loss bug), commit 75074e9 in worktree, merged with main (T38 bitemporal-decision-graph integrated, packages/temporal untouched). (1) rebuild.ts: listM
+    2026-12-18 18:18      prevents: packages/server/test/index.spec.ts T33 review-2 data-loss-bug regression tests [source: tasks/T33-team-server; added: 2026-12-18]
 ```
