@@ -15,4 +15,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 09:57      checks ran: npm run check && node packages/agentstate/dist/bench/m16.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T24-agent-claim-check → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 10:00      verified → integrated      merge 007f80b · combined checks exit 0 · note: npm run check on main → 365/365 passed, exit 0, node packages/agentstate/dist/bench/m16.js on main → recall 100% (9/9), false flags 0/111, all targets met (held-out: CLI ver
     2026-10-29 10:00      combined checks ran: npm run check && node packages/agentstate/dist/bench/m16.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: round 8 (review-2 fixes): held-out key first (e3ed678 09:33, 16 answers, 158 hand-labelled claims, sha only), baseline on old code 18 flags 0 correct (e101cb3), red 7ca8e6d (12 failing) → abea89b + 9cbb7db: self
+    2026-12-18 18:18      prevents: packages/agentstate/test/claims-r8.test.ts T24 review-fix regression tests [source: tasks/T24-agent-claim-check; added: 2026-12-18]
 ```
