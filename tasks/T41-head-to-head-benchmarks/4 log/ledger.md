@@ -15,4 +15,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 21:54      checks ran: npm run check && node packages/bench/dist/h2h.js --check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T41-head-to-head-benchmarks → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 22:08      verified → integrated      merge 9527293444c909c15d903eeb18e2a5644035af06 · combined checks exit 0 · note: npm run check on main -> 477 passed | 14 skipped (491), 0 failed, node packages/bench/dist/h2h.js --check -> exit 0, 7 rows
     2026-10-29 22:08      combined checks ran: npm run check && node packages/bench/dist/h2h.js --check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: Review-2 fix: re-did the red/impl split with explicit git add + before/after content verification, red commit dcd57bf confirmed 0 real logic (throws only), impl commit 51d06b5 confirmed M not A on the stub files
+    2026-12-18 18:18      prevents: packages/bench/test/h2h.test.ts T41 h2h scoreboard regression tests [source: tasks/T41-head-to-head-benchmarks; added: 2026-12-18]
 ```
