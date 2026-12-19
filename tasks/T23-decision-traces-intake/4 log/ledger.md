@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 22:07      checks ran: npm run check && node packages/intake/dist/bench/m30.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T23-decision-traces-intake → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 22:19      verified → integrated      merge 5cdb101ece40b9616e47683f24cc744494fe0dd2 · combined checks exit 0 · note: npm run check on main (487/501, 64/71 files, 1 confirmed-flaky rerun-clean) + node packages/intake/dist/bench/m30.js → seededCaught 10/10, r
     2026-10-29 22:19      combined checks ran: npm run check && node packages/intake/dist/bench/m30.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: Unblocked after root-cause fix (shared vitest timeout, main@3af8a4a) + stale .mole/local/verify-fixtures cleanup. Merged main (4f9b59e): resolved package.json/tsconfig.json/server.ts conflicts in packages/mcp (u
+    2026-12-18 18:18      prevents: packages/intake/test/intake.test.ts T23 intake regression tests [source: tasks/T23-decision-traces-intake; added: 2026-12-18]
 ```
