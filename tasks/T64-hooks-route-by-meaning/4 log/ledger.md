@@ -9,4 +9,6 @@ ledger (newest last, nothing deleted)
     2026-11-03 03:32      checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T64-hooks-route-by-meaning → exit 0 (at new Promise (<anonymous>))
     2026-11-03 03:34      verified → integrated      merge 371f2f9, main 91aec47 full check 1133 pass 0 fail (/Users/a1/.hermes/cache/scratch/mole-build/main-check-waveA.txt) · combined checks exit 0
     2026-11-03 03:34      combined checks ran: npm run check in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: tasks/T64-hooks-route-by-meaning/2 insights.md, proof 4 log/replay.txt · checks exit 0 (merged 371f2f953, ancestor of main confirmed) · resources: retain · prevents: none: already-evidenced clean integration (no
+    2026-12-18 18:18      prevents: none: already-evidenced clean integration (no blocked/failed/changes-requested transition in its own 4 log/ledger.md to prevent) [source: tasks/T64-hooks-route-by-meaning; added: 2026-12-18]
 ```
