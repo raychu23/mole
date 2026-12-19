@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-10-29 23:18      checks ran: npm run check && node packages/coverage/dist/bench/m27.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T35-agent-coverage → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
     2026-10-29 23:26      verified → integrated      merge 691a2ecdf397e44e8f2de85f6e69095d0b507c62 · combined checks exit 0 · note: npm run check on main (525/539, 75/82 files) + node packages/coverage/dist/bench/m27.js → M27a precision 0.842 recall 0.882 (honest miss, lo
     2026-10-29 23:26      combined checks ran: npm run check && node packages/coverage/dist/bench/m27.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 ((Use `node --trace-warnings ...` to show where the warning was created))
+    2026-12-18 18:18      integrated → done      outcome: 2 rounds of root-cause fixing (see 2 insights.md): round 1 resumed-session cwd+time-window attribution rollup (inert on this dataset, documented), round 2 R2-ruling-APPROVED --first-parent fix to the frozen key'
+    2026-12-18 18:18      prevents: packages/coverage/test/index.test.ts T35 coverage regression tests [source: tasks/T35-agent-coverage; added: 2026-12-18]
 ```
