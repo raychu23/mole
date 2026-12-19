@@ -12,4 +12,6 @@ ledger (newest last, nothing deleted)
     2026-10-28 22:49      checks ran: npm run check && node packages/questions/dist/bench/m4.js in /Users/a1/Desktop/CS Code/Project/Mole-worktrees/T14-l3-questions → exit 0 (bench: all targets met)
     2026-10-28 22:52      verified → integrated      merge 4e0e9de · combined checks exit 0 · note: npm run check on main 4e0e9de → 128/128 passed (rerun, first run 1 failed: untouched apps/vscode debounce timing test under load avg ~35) · m4.js on main → past-fix in top3 
     2026-10-28 22:52      combined checks ran: npm run check && node packages/questions/dist/bench/m4.js in /Users/a1/Desktop/CS Code/Project/Mole → exit 0 (bench: all targets met)
+    2026-12-18 18:18      integrated → done      outcome: round 2 @07b7a04 (fix f233906): guard rule narrowed (fix-written lines inside a test block, or the it/test block whose title the fix added, or deleting a whole block T12 names) — 808d068 now asks 3 past-fix ques
+    2026-12-18 18:18      prevents: packages/questions/test/review-fixes.test.ts T14 review-fix regression tests [source: tasks/T14-l3-questions; added: 2026-12-18]
 ```
