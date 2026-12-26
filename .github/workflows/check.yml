@@ -1,5 +1,17 @@
 # T16: every push / PR runs the repo's checks, the self-contained benches and the R2 key guard.
 # Benches that need local clones or paid agents are skipped here with the reason printed (tasks/T16-traces-runs-ci/2 insights.md).
+#
+# T136 (prompt 10, CI Win candidate, NOT merged to main -- local branch ledger/t136-ci-split):
+# split the old single serial job (checkout -> npm ci -> key-guard -> build -> test -> 2 benches)
+# into independent jobs so typecheck and the test suite run in parallel, and the suite itself runs
+# sharded across 4 vitest workers (same approach as T3 Chat's and other real repos' CI -- see
+# tasks/T136-code-health-ci-tests-slop/4 log/prior-art.md: vitest's own sharding guide
+# https://vitest.dev/guide/improving-performance, GitHub's own matrix-sharding writeup
+# https://starsling.dev/best-practices/github-actions/shard-tests, a documented real-world cut from
+# 15min to 4-5min using this exact pattern). key-guard only reads git history (no build needed) so it
+# runs standalone and fails fast. typecheck's dist/ is uploaded once and reused by the benches job
+# instead of rebuilding a third time. vitest does not need dist/ at all (it transforms .ts directly),
+# so the 4 test shards start immediately, in parallel with typecheck, not after it.
 name: check
 
 on:
@@ -9,10 +21,51 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: check-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  check:
+  key-guard:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: key guard
+        run: node scripts/ci/key-guard.mjs
+
+  typecheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: upload dist (for the benches job; vitest itself never needs this)
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: |
+            packages/*/dist
+            apps/*/dist
+          retention-days: 1
+
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
     # packages/temporal's tests (T38/T47 bitemporal store) open a real Postgres and run the
     # package's own src/schema.sql, which creates the non-owner `mole_temporal_app` role with no
     # password (RLS test, must connect as a non-superuser). The dev machines these tests were
@@ -35,33 +88,34 @@ jobs:
     env:
       MOLE_T38_TEST_PG: postgres://postgres@localhost:5432/postgres
     steps:
-      - name: checkout (full history, the key guard and mole check read past commits)
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: setup node
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
+      - run: npm ci
+      - run: npx vitest run --shard=${{ matrix.shard }}/4
 
+  benches:
+    needs: [key-guard, typecheck, test]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
       - name: setup python (MLflow loader, M13)
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: install
-        run: |
+      - run: |
           npm ci
           python -m pip install -r scripts/mlflow/requirements.txt
-
-      - name: key guard
-        run: node scripts/ci/key-guard.mjs
-
-      - name: npm run check
-        run: npm run check
-
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
       - name: bench M3 (T13, since-you-last-looked, scripted temp repo)
         run: node packages/memory/dist/bench/m3.js
 
