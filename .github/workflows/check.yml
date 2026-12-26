@@ -10,8 +10,8 @@
 # https://starsling.dev/best-practices/github-actions/shard-tests, a documented real-world cut from
 # 15min to 4-5min using this exact pattern). key-guard only reads git history (no build needed) so it
 # runs standalone and fails fast. typecheck's dist/ is uploaded once and reused by the benches job
-# instead of rebuilding a third time. vitest does not need dist/ at all (it transforms .ts directly),
-# so the 4 test shards start immediately, in parallel with typecheck, not after it.
+# instead of rebuilding it there. The tests start the built CLIs (packages/*/dist), read old commits and
+# run the python loader, so every shard builds first and has the full history and python.
 name: check
 
 on:
@@ -50,7 +50,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - name: upload dist (for the benches job; vitest itself never needs this)
+      - name: upload dist (for the benches job)
         uses: actions/upload-artifact@v4
         with:
           name: dist
@@ -89,11 +89,19 @@ jobs:
       MOLE_T38_TEST_PG: postgres://postgres@localhost:5432/postgres
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
-      - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          npm ci
+          python -m pip install -r scripts/mlflow/requirements.txt
+      - run: npm run build
       - run: npx vitest run --shard=${{ matrix.shard }}/4
 
   benches:
@@ -102,6 +110,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
